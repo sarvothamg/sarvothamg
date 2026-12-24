@@ -54,3 +54,12 @@ flowchart LR
 - AI-assisted engineering with strict verification gates and offline testability
 
 [LinkedIn](https://linkedin.com/in/sarvotham) · [Portfolio development playbook](PORTFOLIO_PLAYBOOK.md)
+
+## Phase 2 — Offline engineering and AI prototypes
+
+- [HCX-style migration evidence preflight](https://github.com/sarvothamg/vmware-automation/blob/main/migration_lab/HCX_READINESS.md): capacity and fictional evidence gates.
+- [Personal AI and automation labs](https://github.com/sarvothamg/cloud-infrastructure-automation/tree/main/personal_ai_labs): job ranking, infrastructure alert triage, daily planning, SQLite retrieval, mock interview practice, static dashboard, and Kestra orchestration dry run.
+
+All eight are synthetic-data portfolio prototypes. No live infrastructure, job feeds, external AI inference or paid services. The Kestra example has not been executed in a Kestra instance.
+
+[Phase 2 scope and validation](PORTFOLIO_PHASE2.md)
