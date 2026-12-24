@@ -30,9 +30,9 @@ flowchart LR
     WIN -.-> CI
 ```
 
-## Featured Repositories & Active Draft PRs
+## Featured Repositories & Key Milestones
 
-| Repository | What It Demonstrates | Open Draft PRs |
+| Repository | What It Demonstrates | Pull Requests |
 | --- | --- | --- |
 | [vmware-automation](https://github.com/sarvothamg/vmware-automation) | `vmware.vmware` Ansible playbooks & `vmware_info` role, hardened PowerCLI scripts (`SupportsShouldProcess`), offline VM migration readiness simulator, loopback REST API, and deterministic AI triage advisor | [PR #1: Migration lab](https://github.com/sarvothamg/vmware-automation/pull/1) · [PR #2: Lab hardening & syntax CI](https://github.com/sarvothamg/vmware-automation/pull/2) · [PR #3: REST API & AI advisor](https://github.com/sarvothamg/vmware-automation/pull/3) |
 | [cloud-infrastructure-automation](https://github.com/sarvothamg/cloud-infrastructure-automation) | Non-overlapping AWS (`10.10.0.0/16`) & Azure (`10.20.0.0/16`) Terraform skeletons, least-privilege SG/NSG rules, CIDR planner, offline Python policy-as-code checker, and localhost Ansible compliance playbooks | [PR #1: CIDR planner](https://github.com/sarvothamg/cloud-infrastructure-automation/pull/1) · [PR #2: Terraform hardening & Ansible lab](https://github.com/sarvothamg/cloud-infrastructure-automation/pull/2) |
