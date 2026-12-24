@@ -1,16 +1,16 @@
-# Phase 2 portfolio scope
+# Phase 2 standalone portfolio scope
 
-All examples use fictional personal lab data and run without accounts or paid services. They are prototypes, not production integrations.
+Each project has its own repository, README, example, unit tests and CI workflow. All use fictional data only.
 
-| Project | Evidence | Validation scope |
+| Project | Repository | Validation scope |
 |---|---|---|
-| HCX-style readiness | [Preflight lab](https://github.com/sarvothamg/vmware-automation/blob/main/migration_lab/HCX_READINESS.md) | Six local Python tests; no HCX connection |
-| AI job alert | [Lab guide](https://github.com/sarvothamg/cloud-infrastructure-automation/tree/main/personal_ai_labs) | Synthetic posting ranking, no external feed |
-| Kestra orchestration | [Flow template](https://github.com/sarvothamg/cloud-infrastructure-automation/blob/main/kestra/migration_review.yml) | YAML parsed; independent Python dry-run tested; no Kestra runtime |
-| Infrastructure ops advisor | [Lab guide](https://github.com/sarvothamg/cloud-infrastructure-automation/tree/main/personal_ai_labs) | Deterministic fictional alert triage, read-only |
-| Personal assistant | [Lab guide](https://github.com/sarvothamg/cloud-infrastructure-automation/tree/main/personal_ai_labs) | Time-budgeted planning |
-| Secondary brain | [Lab guide](https://github.com/sarvothamg/cloud-infrastructure-automation/tree/main/personal_ai_labs) | SQLite lexical retrieval, no generative or vector model |
-| Interview practice | [Lab guide](https://github.com/sarvothamg/cloud-infrastructure-automation/tree/main/personal_ai_labs) | Mock question bank and deterministic rubric |
-| Job and interview dashboard | [Lab guide](https://github.com/sarvothamg/cloud-infrastructure-automation/tree/main/personal_ai_labs) | Local static HTML and JSON output |
+| HCX-style readiness | [hcx-readiness-agent](https://github.com/sarvothamg/hcx-readiness-agent) | Six tests; fictional capacity and evidence gates |
+| AI job alert | [ai-job-alert-agent](https://github.com/sarvothamg/ai-job-alert-agent) | Four tests; synthetic job ranking, no live feeds |
+| Kestra orchestration | [kestra-orchestration](https://github.com/sarvothamg/kestra-orchestration) | Four tests; Python dry-run only; YAML not executed in Kestra |
+| Infrastructure ops advisor | [ai-infra-ops-agent](https://github.com/sarvothamg/ai-infra-ops-agent) | Three tests; deterministic read-only alert triage |
+| Personal planning assistant | [personal-ai-assistant](https://github.com/sarvothamg/personal-ai-assistant) | Three tests; synthetic time-budgeted planning |
+| Secondary brain | [rag-secondary-brain](https://github.com/sarvothamg/rag-secondary-brain) | Three tests; lexical SQLite retrieval, no vector/LLM |
+| Mock interview practice | [ai-interview-practice](https://github.com/sarvothamg/ai-interview-practice) | Two tests; deterministic rubric |
+| Job and interview dashboard | [job-interview-dashboard](https://github.com/sarvothamg/job-interview-dashboard) | Two tests; static fictional HTML and JSON input |
 
-The seven shared labs have 15 local Python tests; together with the HCX-style lab, 21 new tests passed locally. See [cloud PR #3](https://github.com/sarvothamg/cloud-infrastructure-automation/pull/3) and [VMware PR #4](https://github.com/sarvothamg/vmware-automation/pull/4) for CI records. No live infrastructure, external accounts, credentials, or deployments are required.
+27 local standalone tests passed. Each repository has its own Actions workflow; see its Actions tab for run results. No live external integrations, credentials, deployments, or paid services. Original grouped implementations remain intact.

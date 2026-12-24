@@ -55,11 +55,17 @@ flowchart LR
 
 [LinkedIn](https://linkedin.com/in/sarvotham) · [Portfolio development playbook](PORTFOLIO_PLAYBOOK.md)
 
-## Phase 2 — Offline engineering and AI prototypes
+## Phase 2 — Standalone offline engineering and AI prototypes
 
-- [HCX-style migration evidence preflight](https://github.com/sarvothamg/vmware-automation/blob/main/migration_lab/HCX_READINESS.md): capacity and fictional evidence gates.
-- [Personal AI and automation labs](https://github.com/sarvothamg/cloud-infrastructure-automation/tree/main/personal_ai_labs): job ranking, infrastructure alert triage, daily planning, SQLite retrieval, mock interview practice, static dashboard, and Kestra orchestration dry run.
+- [HCX-style readiness](https://github.com/sarvothamg/hcx-readiness-agent) — Six tests; fictional capacity and evidence gates.
+- [AI job alert](https://github.com/sarvothamg/ai-job-alert-agent) — Four tests; synthetic job ranking, no live feeds.
+- [Kestra orchestration](https://github.com/sarvothamg/kestra-orchestration) — Four tests; Python dry-run only; YAML not executed in Kestra.
+- [Infrastructure ops advisor](https://github.com/sarvothamg/ai-infra-ops-agent) — Three tests; deterministic read-only alert triage.
+- [Personal planning assistant](https://github.com/sarvothamg/personal-ai-assistant) — Three tests; synthetic time-budgeted planning.
+- [Secondary brain](https://github.com/sarvothamg/rag-secondary-brain) — Three tests; lexical SQLite retrieval, no vector/LLM.
+- [Mock interview practice](https://github.com/sarvothamg/ai-interview-practice) — Two tests; deterministic rubric.
+- [Job and interview dashboard](https://github.com/sarvothamg/job-interview-dashboard) — Two tests; static fictional HTML and JSON input.
 
-All eight are synthetic-data portfolio prototypes. No live infrastructure, job feeds, external AI inference or paid services. The Kestra example has not been executed in a Kestra instance.
+All eight are synthetic-data personal lab prototypes; no live systems, job feeds, paid services or hosted AI inference. The original grouped labs remain in the VMware and cloud repositories as historical integration examples.
 
 [Phase 2 scope and validation](PORTFOLIO_PHASE2.md)
