@@ -1,30 +1,56 @@
 # Sarvotham Golla
 
-Infrastructure & Platform Engineer | VMware | Windows | Automation
+Infrastructure & Platform Engineer | VMware | Windows | Cloud | AI-Assisted Automation
 
-I build infrastructure automation with Python, PowerShell and Ansible. This portfolio uses fictional or personal lab data to demonstrate practical engineering workflows, safety checks, repeatable tests and documentation.
+I build practical infrastructure automation using Python, PowerShell, Ansible, and Terraform. This portfolio uses **fictional personal lab data only** (`example.com`, RFC 5737 documentation CIDRs) to demonstrate repeatable workflows, least-privilege defaults, automated tests, and explicit safety gates.
 
-## Featured repositories
+## Portfolio Architecture
 
-| Project | What it demonstrates |
-| --- | --- |
-| [VMware Automation](https://github.com/sarvothamg/vmware-automation) | vSphere Ansible and PowerCLI examples; [offline migration readiness lab PR](https://github.com/sarvothamg/vmware-automation/pull/1) |
-| [Windows Automation](https://github.com/sarvothamg/ansible-windows-automation) | WinRM and Ansible playbooks; [lab safety and syntax validation PR](https://github.com/sarvothamg/ansible-windows-automation/pull/1) |
-| [Cloud Infrastructure Automation](https://github.com/sarvothamg/cloud-infrastructure-automation) | Terraform AWS/Azure network examples; [offline CIDR planning lab PR](https://github.com/sarvothamg/cloud-infrastructure-automation/pull/1) |
+```mermaid
+flowchart LR
+    subgraph Profile["Portfolio Hub (sarvothamg)"]
+        HUB["Profile + Playbook"]
+    end
 
-The linked pull requests contain AI-assisted portfolio enhancements and their test evidence. Offline simulations and syntax checks are not equivalent to live infrastructure validation.
+    subgraph Labs["Active Infrastructure & AI Labs"]
+        VMW["vmware-automation<br/>Ansible (vmware.vmware) + PowerCLI<br/>Migration Readiness API + AI Advisor"]
+        CLD["cloud-infrastructure-automation<br/>AWS/Azure Terraform (Least Privilege)<br/>Policy-as-Code + Offline Ansible"]
+        WIN["ansible-windows-automation<br/>WinRM HTTPS + TLS Validation<br/>Gated Playbooks + Syntax CI"]
+    end
 
-## Technical focus
+    subgraph Gates["Automated Offline Verification"]
+        CI["GitHub Actions<br/>Python unittest · Terraform validate<br/>Ansible syntax · PowerShell AST"]
+    end
 
-- VMware vSphere, vCenter, infrastructure migration and virtualization
-- Windows Server, Active Directory and PowerShell
-- Ansible, Python, APIs and infrastructure automation
-- Infrastructure as Code, CI/CD and platform engineering
+    HUB --> VMW
+    HUB --> CLD
+    HUB --> WIN
+    VMW -.-> CI
+    CLD -.-> CI
+    WIN -.-> CI
+```
 
-## Currently learning and building
+## Featured Repositories & Active Draft PRs
 
-- Terraform, Kubernetes and VMware Cloud Foundation
-- Test-driven infrastructure automation and CI workflows
-- AI-assisted engineering with explicit safety and verification gates
+| Repository | What It Demonstrates | Open Draft PRs |
+| --- | --- | --- |
+| [vmware-automation](https://github.com/sarvothamg/vmware-automation) | `vmware.vmware` Ansible playbooks & `vmware_info` role, hardened PowerCLI scripts (`SupportsShouldProcess`), offline VM migration readiness simulator, loopback REST API, and deterministic AI triage advisor | [PR #1: Migration lab](https://github.com/sarvothamg/vmware-automation/pull/1) · [PR #2: Lab hardening & syntax CI](https://github.com/sarvothamg/vmware-automation/pull/2) · [PR #3: REST API & AI advisor](https://github.com/sarvothamg/vmware-automation/pull/3) |
+| [cloud-infrastructure-automation](https://github.com/sarvothamg/cloud-infrastructure-automation) | Non-overlapping AWS (`10.10.0.0/16`) & Azure (`10.20.0.0/16`) Terraform skeletons, least-privilege SG/NSG rules, CIDR planner, offline Python policy-as-code checker, and localhost Ansible compliance playbooks | [PR #1: CIDR planner](https://github.com/sarvothamg/cloud-infrastructure-automation/pull/1) · [PR #2: Terraform hardening & Ansible lab](https://github.com/sarvothamg/cloud-infrastructure-automation/pull/2) |
+| [ansible-windows-automation](https://github.com/sarvothamg/ansible-windows-automation) | WinRM HTTPS Windows Server playbooks with TLS certificate validation, env-var credentials, explicit change-approval gates, and syntax CI | [PR #1: Lab safety & CI](https://github.com/sarvothamg/ansible-windows-automation/pull/1) · [PR #2: Architecture docs](https://github.com/sarvothamg/ansible-windows-automation/pull/2) |
+
+> **Validation note:** GitHub Actions runs offline unit tests, HTTP loopback integration tests, Terraform `fmt`/`validate`, Python policy checks, Ansible syntax/local checks, and PowerShell AST parsing. Offline checks are explicitly separated from live infrastructure execution.
+
+## Technical Focus
+
+- **Virtualization & Migration:** VMware vSphere, vCenter, PowerCLI, migration preflight automation
+- **Windows & Automation:** Windows Server, Active Directory, PowerShell, Ansible, WinRM
+- **Cloud & IaC:** AWS, Azure, Terraform, policy-as-code, CI/CD with GitHub Actions
+- **Software & AI Engineering:** Python REST APIs, OpenAPI schemas, deterministic triage advisors, pluggable LLM safety boundaries
+
+## Currently Learning & Building
+
+- Terraform security hardening, policy-as-code, and Kubernetes fundamentals
+- VMware Cloud Foundation (VCF) workflows
+- AI-assisted engineering with strict verification gates and offline testability
 
 [LinkedIn](https://linkedin.com/in/sarvotham) · [Portfolio development playbook](PORTFOLIO_PLAYBOOK.md)
