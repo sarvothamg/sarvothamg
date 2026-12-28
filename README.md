@@ -12,41 +12,34 @@
   <a href="https://github.com/sarvothamg?tab=repositories"><strong>All 12 Repositories</strong></a>
 </p>
 
-<p align="center">
-  <img src="assets/metrics-strip.svg" alt="Portfolio Metrics: 12 Repositories, 32 Standalone Tests, Offline Lab Scope, GitHub Actions CI" width="100%" />
-</p>
+<p align="center"><strong>12 repositories · 32 standalone tests · GitHub Actions · Personal lab scope</strong></p>
 
 <p align="center">
   <img src="assets/section-divider.svg" alt="" width="100%" />
 </p>
 
-## Featured Engineering Systems
+## Featured Projects
 
 <p align="center">
-  <a href="https://github.com/sarvothamg/vmware-automation">
-    <img src="assets/card-vmware.svg" alt="vmware-automation: Ansible, PowerCLI, Loopback REST API, and Deterministic Triage" width="49%" />
-  </a>
-  <a href="https://github.com/sarvothamg/hcx-readiness-agent">
-    <img src="assets/card-hcx.svg" alt="hcx-readiness-agent: Offline HCX-Style Evidence and Capacity Preflight (6 Tests)" width="49%" />
-  </a>
-  <br />
-  <a href="https://github.com/sarvothamg/cloud-infrastructure-automation">
-    <img src="assets/card-cloud.svg" alt="cloud-infrastructure-automation: AWS & Azure Terraform, CIDR Planner, Policy-as-Code, Localhost Ansible" width="49%" />
-  </a>
-  <a href="https://github.com/sarvothamg/ansible-windows-automation">
-    <img src="assets/card-windows.svg" alt="ansible-windows-automation: WinRM HTTPS, TLS Validation, Approval-Gated Windows Playbooks" width="49%" />
-  </a>
+  <a href="https://github.com/sarvothamg/vmware-automation"><img src="assets/featured-vmware-v2.svg" alt="VMware Automation — vSphere automation with Ansible, PowerCLI and offline migration readiness APIs." width="48%" /></a>
+  <a href="https://github.com/sarvothamg/hcx-readiness-agent"><img src="assets/featured-hcx-v2.svg" alt="HCX Readiness Agent — Capacity and evidence preflight with fail-closed approval gates." width="48%" /></a>
 </p>
 
 <p align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%" />
+  <a href="https://github.com/sarvothamg/cloud-infrastructure-automation"><img src="assets/featured-cloud-v2.svg" alt="Cloud Infrastructure — AWS and Azure Terraform templates, CIDR planning and policy checks." width="48%" /></a>
+  <a href="https://github.com/sarvothamg/ansible-windows-automation"><img src="assets/featured-windows-v2.svg" alt="Windows Automation — Windows Server playbooks with WinRM HTTPS and explicit change approvals." width="48%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/sarvothamg/ai-infra-ops-agent"><img src="assets/featured-ops-v2.svg" alt="AI Infrastructure Ops — Read-only fictional alert triage and deterministic recommendations." width="48%" /></a>
+  <a href="https://github.com/sarvothamg/rag-secondary-brain"><img src="assets/featured-rag-v2.svg" alt="Secondary Brain — Local SQLite lexical retrieval with source references and evidence excerpts." width="48%" /></a>
 </p>
 
 ## Portfolio Architecture
 
-<p align="center">
-  <img src="assets/architecture.svg" alt="Portfolio Engineering and Offline Verification Architecture" width="100%" />
-</p>
+**Personal or fictional inputs → validation and policy checks → read-only recommendations or approved lab operations → automated verification.**
+
+[Explore the engineering playbook](PORTFOLIO_PLAYBOOK.md) for the detailed architecture and validation boundaries.
 
 <p align="center">
   <img src="assets/section-divider.svg" alt="" width="100%" />
@@ -84,5 +77,5 @@ All 8 Phase 2 standalone Python prototypes (including [hcx-readiness-agent](http
 ## Engineering Standards & Lab Boundaries
 
 - **Safety by default:** TLS certificate validation enabled, explicit `lab_change_approved=true` gates on mutating playbooks, least-privilege CIDR/security-group rules, and keeping credentials out of source control.
-- **Offline verification:** Python `unittest` and HTTP loopback tests, `terraform fmt`/`validate`, `ansible-playbook --syntax-check`, and PowerShell AST parsing run via GitHub Actions.
+- **Offline verification:** Python `unittest` and HTTP loopback tests, `terraform fmt`/`validate`, `ansible-playbook --syntax-check`, and PowerShell AST parsing are configured in GitHub Actions. See individual repository runs for the latest results.
 - **Personal lab scope:** All repositories use fictional datasets and `example.com` hostnames. They do not connect to employer systems, provision paid cloud infrastructure, or invoke hosted AI APIs. Currently exploring VMware Cloud Foundation, Kubernetes, and policy-as-code.
