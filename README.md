@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/metrics-strip.svg" alt="Portfolio Metrics: 12 Repositories, 32 Standalone Tests, 100% Offline-Safe, GitHub Actions CI" width="100%" />
+  <img src="assets/metrics-strip.svg" alt="Portfolio Metrics: 12 Repositories, 32 Standalone Tests, Offline Lab Scope, GitHub Actions CI" width="100%" />
 </p>
 
 <p align="center">
@@ -83,6 +83,6 @@ All 8 Phase 2 standalone Python prototypes (including [hcx-readiness-agent](http
 
 ## Engineering Standards & Lab Boundaries
 
-- **Safety by default:** TLS certificate validation enabled, explicit `lab_change_approved=true` gates on mutating playbooks, least-privilege CIDR/security-group rules, and zero committed credentials.
+- **Safety by default:** TLS certificate validation enabled, explicit `lab_change_approved=true` gates on mutating playbooks, least-privilege CIDR/security-group rules, and keeping credentials out of source control.
 - **Offline verification:** Python `unittest` and HTTP loopback tests, `terraform fmt`/`validate`, `ansible-playbook --syntax-check`, and PowerShell AST parsing run via GitHub Actions.
 - **Personal lab scope:** All repositories use fictional datasets and `example.com` hostnames. They do not connect to employer systems, provision paid cloud infrastructure, or invoke hosted AI APIs. Currently exploring VMware Cloud Foundation, Kubernetes, and policy-as-code.
