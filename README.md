@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sarvothamg/cloud-infrastructure-automation"><img src="assets/featured-cloud-v2.svg" alt="Cloud Infrastructure — AWS and Azure Terraform templates, CIDR planning and policy checks." width="48%" /></a>
+  <a href="https://github.com/sarvothamg/cloud-infrastructure-automation"><img src="assets/featured-iac-v3.svg" alt="Cloud Infrastructure — AWS and Azure Terraform templates, CIDR planning and policy checks." width="48%" /></a>
   <a href="https://github.com/sarvothamg/ansible-windows-automation"><img src="assets/featured-windows-v2.svg" alt="Windows Automation — Windows Server playbooks with WinRM HTTPS and explicit change approvals." width="48%" /></a>
 </p>
 
