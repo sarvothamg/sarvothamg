@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Sarvotham Golla - Infrastructure and Platform Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="55%" stop-color="#0A1326" />
+      <stop offset="100%" stop-color="#07182E" />
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="78%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#1D4ED8" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#050811" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowLeft" cx="15%" cy="80%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#050811" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="silverText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="65%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="360" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="360" rx="16" fill="url(#grid)" />
+  <rect width="1200" height="360" rx="16" fill="url(#glowBlue)" />
+  <rect width="1200" height="360" rx="16" fill="url(#glowLeft)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="15.5" fill="none" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Subtle Futuristic Network Topology (Right Side) -->
+  <g opacity="0.75">
+    <path d="M 740 280 C 830 220, 910 245, 985 160 C 1045 95, 1110 115, 1165 65" fill="none" stroke="#1E3A5F" stroke-width="1.5" />
+    <path d="M 770 110 C 860 155, 930 120, 1020 185 C 1080 230, 1135 215, 1175 255" fill="none" stroke="#1E3A5F" stroke-width="1.2" />
+    <path d="M 850 315 L 985 160 L 1115 190" fill="none" stroke="#0EA5E9" stroke-width="1" stroke-opacity="0.35" stroke-dasharray="4 4" />
+
+    <!-- Animated pulse dot -->
+    <circle r="3.5" fill="#38BDF8">
+      <animateMotion dur="6s" repeatCount="indefinite" path="M 740 280 C 830 220, 910 245, 985 160 C 1045 95, 1110 115, 1165 65" />
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle r="2.8" fill="#818CF8">
+      <animateMotion dur="7.5s" repeatCount="indefinite" path="M 770 110 C 860 155, 930 120, 1020 185 C 1080 230, 1135 215, 1175 255" />
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="7.5s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Orbital rings -->
+    <circle cx="985" cy="160" r="68" fill="none" stroke="#38BDF8" stroke-width="0.9" stroke-opacity="0.22" stroke-dasharray="6 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 985 160" to="360 985 160" dur="36s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="985" cy="160" r="105" fill="none" stroke="#64748B" stroke-width="0.7" stroke-opacity="0.2" />
+
+    <!-- Nodes -->
+    <circle cx="985" cy="160" r="6" fill="#0EA5E9" />
+    <circle cx="985" cy="160" r="12" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.55" />
+    <circle cx="850" cy="315" r="3.5" fill="#94A3B8" />
+    <circle cx="1115" cy="190" r="4" fill="#38BDF8" />
+    <circle cx="770" cy="110" r="3.5" fill="#818CF8" />
+    <circle cx="1165" cy="65" r="3.5" fill="#38BDF8" />
+  </g>
+
+  <!-- Left Content -->
+  <g transform="translate(64, 68)">
+    <!-- Status Pill -->
+    <rect x="0" y="0" width="328" height="28" rx="14" fill="#0F172A" stroke="#1E3A5F" stroke-width="1" />
+    <circle cx="18" cy="14" r="4" fill="#38BDF8">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="32" y="18.5" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#7DD3FC">INFRASTRUCTURE &amp; AUTOMATION LABS</text>
+
+    <!-- Name -->
+    <text x="0" y="96" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1" fill="url(#silverText)">Sarvotham Golla</text>
+
+    <!-- Role -->
+    <text x="2" y="134" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0.4" fill="#38BDF8">Infrastructure &amp; Platform Engineer</text>
+
+    <!-- Accent Hairline -->
+    <rect x="0" y="156" width="540" height="1.5" fill="url(#accentLine)" />
+
+    <!-- Focus Pillars -->
+    <text x="0" y="190" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Arial, sans-serif" font-size="14.5" font-weight="500" letter-spacing="0.8" fill="#CBD5E1">VMWARE  ·  WINDOWS SERVER  ·  CLOUD &amp; TERRAFORM  ·  PYTHON &amp; ANSIBLE</text>
+
+    <!-- Subcaption -->
+    <text x="0" y="224" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Designing repeatable, least-privilege, and offline-verifiable infrastructure automation.</text>
+  </g>
+</svg>

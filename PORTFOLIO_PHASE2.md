@@ -11,6 +11,6 @@ Each project has its own repository, README, example, unit tests and CI workflow
 | Personal planning assistant | [personal-ai-assistant](https://github.com/sarvothamg/personal-ai-assistant) | Three tests; synthetic time-budgeted planning |
 | Secondary brain | [rag-secondary-brain](https://github.com/sarvothamg/rag-secondary-brain) | Three tests; lexical SQLite retrieval, no vector/LLM |
 | Mock interview practice | [ai-interview-practice](https://github.com/sarvothamg/ai-interview-practice) | Two tests; deterministic rubric |
-| Job and interview dashboard | [job-interview-dashboard](https://github.com/sarvothamg/job-interview-dashboard) | Two tests; static fictional HTML and JSON input |
+| Job and interview dashboard | [job-interview-dashboard](https://github.com/sarvothamg/job-interview-dashboard) | Seven tests; static fictional HTML, career snapshot renderer, and JSON input |
 
-27 local standalone tests passed. Each repository has its own Actions workflow; see its Actions tab for run results. No live external integrations, credentials, deployments, or paid services. Original grouped implementations remain intact.
+32 local standalone tests passed. Each repository has its own Actions workflow; see its Actions tab for run results. No live external integrations, credentials, deployments, or paid services. Original grouped implementations remain intact.

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 108" width="1200" height="108" role="img" aria-label="Verified Portfolio Metrics">
+  <defs>
+    <linearGradient id="stripBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="50%" stop-color="#0B1324" />
+      <stop offset="100%" stop-color="#070B14" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="108" rx="12" fill="url(#stripBg)" stroke="#1E293B" stroke-width="1.2" />
+
+  <!-- Dividers -->
+  <line x1="300" y1="22" x2="300" y2="86" stroke="#1E293B" stroke-width="1" />
+  <line x1="600" y1="22" x2="600" y2="86" stroke="#1E293B" stroke-width="1" />
+  <line x1="900" y1="22" x2="900" y2="86" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Metric 1 -->
+  <g transform="translate(32, 34)">
+    <text x="0" y="18" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#F8FAFC">12</text>
+    <text x="48" y="14" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#38BDF8">REPOSITORIES</text>
+    <text x="0" y="42" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" fill="#94A3B8">11 technical labs + 1 portfolio hub</text>
+  </g>
+
+  <!-- Metric 2 -->
+  <g transform="translate(332, 34)">
+    <text x="0" y="18" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#F8FAFC">32</text>
+    <text x="48" y="14" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#38BDF8">STANDALONE TESTS</text>
+    <text x="0" y="42" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Verified across 8 Phase 2 Python repos</text>
+  </g>
+
+  <!-- Metric 3 -->
+  <g transform="translate(632, 34)">
+    <text x="0" y="18" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#F8FAFC">LAB</text>
+    <text x="92" y="14" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#38BDF8">OFFLINE SCOPE</text>
+    <text x="0" y="42" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Fictional data · No live integrations</text>
+  </g>
+
+  <!-- Metric 4 -->
+  <g transform="translate(932, 34)">
+    <text x="0" y="18" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#38BDF8">CI</text>
+    <text x="42" y="14" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">GITHUB ACTIONS</text>
+    <text x="0" y="42" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Automated checks on all 11 project mains</text>
+  </g>
+</svg>
