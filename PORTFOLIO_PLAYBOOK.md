@@ -23,10 +23,8 @@ Use this playbook with an AI coding assistant for one task at a time.
 
 ## Next tasks, in priority order
 
-- Review the existing VMware, Windows and cloud draft pull requests and actual CI results.
-- Fix remaining VMware example issues: credential placeholders, TLS validation, controller delegation, and explicit change approval. Test syntax without contacting real infrastructure.
-- Develop an offline API layer for the readiness lab, then test it with fictional data.
-- Verify Windows playbooks only in an authorized personal Windows lab.
-- Improve Terraform examples with least-privilege networking and provider validation; do not apply automatically.
-- Replace cloud Ansible placeholder directories with a small testable lab example.
-- Add screenshots or a demo only after reproducible evidence is available.
+- Verify Windows playbooks only in an authorized personal Windows lab (live WinRM HTTPS connectivity, trusted CA certificates, and idempotence).
+- Verify VMware Ansible and PowerCLI playbooks only in an authorized personal vCenter lab (live connectivity and `-WhatIf`/approval gates).
+- Validate the declarative Kestra workflow (`kestra/migration_review.yml`) in a separately authorized local Kestra instance if provisioned.
+- Add screenshots or a demo only after reproducible live-lab evidence is available.
+- Keep `README.md` and `PORTFOLIO_PHASE2.md` synchronized whenever standalone repositories add tests or features.

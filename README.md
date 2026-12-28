@@ -8,7 +8,7 @@ I build practical infrastructure automation using Python, PowerShell, Ansible an
 
 ## Portfolio at a glance
 
-**12 repositories** — 11 technical project repositories and this profile hub. The eight standalone Python lab prototypes have 27 passing local tests and green GitHub Actions workflows on their main branches.
+**12 repositories** — 11 technical project repositories and this profile hub. The eight standalone Python lab prototypes have 32 passing local tests and green GitHub Actions workflows on their main branches.
 
 | Area | Projects |
 | --- | ---: |
@@ -63,7 +63,7 @@ flowchart TD
 | --- | --- |
 | [ai-job-alert-agent](https://github.com/sarvothamg/ai-job-alert-agent) | Synthetic job ranking, skill gaps and eligibility review; no live job feeds. |
 | [ai-interview-practice](https://github.com/sarvothamg/ai-interview-practice) | Mock questions and deterministic practice rubric. |
-| [job-interview-dashboard](https://github.com/sarvothamg/job-interview-dashboard) | Portable static HTML dashboard with fictional job and interview records. |
+| [job-interview-dashboard](https://github.com/sarvothamg/job-interview-dashboard) | Portable static HTML and career snapshot dashboard with fictional job and interview records. |
 
 ## Engineering and validation
 
