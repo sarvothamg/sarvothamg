@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="assets/hero-banner.svg" alt="Sarvotham Golla — Infrastructure & Platform Engineer" width="100%" />
-</p>
+<h1 align="center">Sarvotham Golla</h1>
+<p align="center"><strong>Infrastructure &amp; Platform Engineer</strong><br/>VMware · HCX · Windows · Cloud · Automation</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/sarvotham"><strong>LinkedIn</strong></a>
@@ -21,19 +20,18 @@
 ## Featured Projects
 
 <p align="center">
-  <a href="https://github.com/sarvothamg/vmware-automation"><img src="assets/featured-vmware-v2.svg" alt="VMware Automation — vSphere automation with Ansible, PowerCLI and offline migration readiness APIs." width="48%" /></a>
-  <a href="https://github.com/sarvothamg/hcx-readiness-agent"><img src="assets/featured-hcx-v2.svg" alt="HCX Readiness Agent — Capacity and evidence preflight with fail-closed approval gates." width="48%" /></a>
+  <a href="https://github.com/sarvothamg/vmware-automation"><img src="assets/cinematic/vmware.jpg" width="32%" alt="VMware Automation — vSphere automation with Ansible, PowerCLI and readiness APIs." /></a>
+  <a href="https://github.com/sarvothamg/hcx-readiness-agent"><img src="assets/cinematic/hcx.jpg" width="32%" alt="HCX Readiness Agent — Offline capacity and evidence checks with fail-closed approval gates." /></a>
+  <a href="https://github.com/sarvothamg/cloud-infrastructure-automation"><img src="assets/cinematic/iac.jpg" width="32%" alt="Cloud Infrastructure — Terraform templates, network planning and policy checks for AWS and Azure." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/sarvothamg/cloud-infrastructure-automation"><img src="assets/featured-iac-v3.svg" alt="Cloud Infrastructure — AWS and Azure Terraform templates, CIDR planning and policy checks." width="48%" /></a>
-  <a href="https://github.com/sarvothamg/ansible-windows-automation"><img src="assets/featured-windows-v2.svg" alt="Windows Automation — Windows Server playbooks with WinRM HTTPS and explicit change approvals." width="48%" /></a>
+  <a href="https://github.com/sarvothamg/ansible-windows-automation"><img src="assets/cinematic/windows.jpg" width="32%" alt="Windows Automation — Windows Server playbooks with WinRM HTTPS and explicit change approvals." /></a>
+  <a href="https://github.com/sarvothamg/ai-infra-ops-agent"><img src="assets/cinematic/ops.jpg" width="32%" alt="AI Infrastructure Ops — Read-only alert triage and deterministic recommendations using fictional data." /></a>
+  <a href="https://github.com/sarvothamg/rag-secondary-brain"><img src="assets/cinematic/rag.jpg" width="32%" alt="Secondary Brain — Local SQLite search with source IDs and evidence excerpts." /></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/sarvothamg/ai-infra-ops-agent"><img src="assets/featured-ops-v2.svg" alt="AI Infrastructure Ops — Read-only fictional alert triage and deterministic recommendations." width="48%" /></a>
-  <a href="https://github.com/sarvothamg/rag-secondary-brain"><img src="assets/featured-rag-v2.svg" alt="Secondary Brain — Local SQLite lexical retrieval with source references and evidence excerpts." width="48%" /></a>
-</p>
+*Concept illustrations for personal lab projects; click any card to explore its source code.*
 
 ## Portfolio Architecture
 
@@ -47,9 +45,10 @@
 
 ## Technical Capabilities
 
-<p align="center">
-  <img src="assets/skills-matrix.svg" alt="Technical Capabilities across Virtualization, Automation, Cloud, and AI-Assisted Ops" width="100%" />
-</p>
+| Infrastructure | Automation | Cloud &amp; Platform | Operations |
+| --- | --- | --- | --- |
+| VMware vSphere, HCX, Windows Server, AD | Python, PowerShell, Ansible | Terraform, AWS, Azure | GitHub Actions, policy checks, migration readiness |
+
 
 <p align="center">
   <img src="assets/section-divider.svg" alt="" width="100%" />
