@@ -75,7 +75,7 @@
 | Kubernetes platform | Tenant quota, isolation and read-only RBAC manifests |
 | Observability | Prometheus metrics and Grafana dashboard configuration |
 
-**27 local automated tests + live loopback HTTP smoke checks passed.** Docker, Kubernetes cluster, real NVIDIA GPU and model inference validation remain pending. All inputs are fictional.
+**27 local automated tests + live loopback HTTP smoke checks passed.** Docker Compose and ephemeral Kubernetes deployment, tenant objects and read-only RBAC [passed in CI](https://github.com/sarvothamg/ai-infra-ops-agent/actions/runs/52616875586). Real NVIDIA GPU and model inference validation remain pending. All inputs are fictional.
 
 ## Portfolio Architecture
 
