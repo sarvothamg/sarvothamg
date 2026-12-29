@@ -48,7 +48,7 @@
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/sarvothamg/ai-infra-ops-agent"><img src="assets/cinematic/ai-operator.png" width="100%" alt="AI Infrastructure Operations concept illustration" /></a><br/>
       <strong><a href="https://github.com/sarvothamg/ai-infra-ops-agent">AI Infrastructure Platform Lab</a></strong><br/>
-      <sub>Multi-agent routing · mock inference · GPU scheduling simulation</sub><br/>
+      <sub>Multi-agent routing · live vLLM gateway lab · GPU scheduling simulation</sub><br/>
       <sub>FastAPI • Kubernetes policies • Prometheus / Grafana</sub><br/>
       <a href="https://github.com/sarvothamg/ai-infra-ops-agent">Explore source code →</a>
     </td>
@@ -61,7 +61,7 @@
   </tr>
 </table>
 
-*Concept illustrations for personal lab projects; not production screenshots. AI platform uses deterministic specialist routing, synthetic GPU telemetry and mock inference, not a production deployment.*
+*Concept illustrations for personal lab projects; not production screenshots. AI platform uses deterministic specialist routing, synthetic GPU telemetry and default mock inference with an optional tested local vLLM backend, not a production deployment.*
 
 ## Flagship: AI Infrastructure Platform Lab
 
@@ -70,12 +70,12 @@
 | Engineering module | Verified scope |
 | --- | --- |
 | Specialist orchestration | GPU, Kubernetes, virtualization and SRE handoffs; read-only recommendations |
-| Inference gateway | Mock OpenAI-style chat and SSE streaming; stable/canary routing |
+| Inference gateway | OpenAI-style chat; optional real loopback vLLM backend (non-streaming smoke passed); buffered SSE and lab canary routing |
 | GPU resource scheduling | Synthetic best-fit allocation, atomic rollback, queue recovery |
 | Kubernetes platform | Tenant quota, isolation and read-only RBAC manifests |
 | Observability | Prometheus metrics and Grafana dashboard configuration |
 
-**27 local automated tests + live loopback HTTP smoke checks passed.** Docker Compose and ephemeral Kubernetes deployment, tenant objects and read-only RBAC [passed in CI](https://github.com/sarvothamg/ai-infra-ops-agent/actions/runs/52616875586). [Separate real GPU inference tests passed](https://github.com/sarvothamg/ai-infra-ops-agent/tree/main/platform_lab/gpu_validation): 2× Tesla T4 CUDA computation, Transformers and vLLM 0.36.0 offline inference in a personal notebook. The integrated gateway and GPU scheduler remain simulated. All inputs are fictional.
+**39 local platform tests + live loopback HTTP smoke checks passed.** Docker Compose and ephemeral Kubernetes deployment, tenant objects and read-only RBAC [passed in CI](https://github.com/sarvothamg/ai-infra-ops-agent/actions/runs/52616875586). [Separate real GPU inference tests passed](https://github.com/sarvothamg/ai-infra-ops-agent/tree/main/platform_lab/gpu_validation): 2× Tesla T4 CUDA computation, Transformers and vLLM 0.36.0 offline inference in a personal notebook. [Real FastAPI-to-vLLM gateway smoke passed](https://github.com/sarvothamg/ai-infra-ops-agent/blob/main/platform_lab/gateway/EVIDENCE.md) in the owner's personal Kaggle GPU notebook (2026-12-29); gateway defaults to simulation, GPU scheduling remains simulated. All inputs are fictional.
 
 ## Portfolio Architecture
 
@@ -105,7 +105,7 @@ The original 8 Phase 2 standalone Python prototypes (including [hcx-readiness-ag
 - **Cloud & Orchestration**
   - [**kestra-orchestration**](https://github.com/sarvothamg/kestra-orchestration) — Fail-closed Python migration review dry run and declarative Kestra YAML template *(4 tests; YAML parsed, not executed in a live Kestra server)*.
 - **AI-Assisted Infrastructure & Retrieval**
-  - [**ai-infra-ops-agent**](https://github.com/sarvothamg/ai-infra-ops-agent) — [Integrated AI infrastructure platform lab](https://github.com/sarvothamg/ai-infra-ops-agent/tree/main/platform_lab) *(27 additional local tests; mock inference and GPU simulation)*, plus original read-only triage advisor *(3 tests)*.
+  - [**ai-infra-ops-agent**](https://github.com/sarvothamg/ai-infra-ops-agent) — [Integrated AI infrastructure platform lab](https://github.com/sarvothamg/ai-infra-ops-agent/tree/main/platform_lab) *(39 platform tests; optional live vLLM gateway and GPU scheduling simulation)*, plus original read-only triage advisor *(3 tests)*.
   - [**rag-secondary-brain**](https://github.com/sarvothamg/rag-secondary-brain) — SQLite-backed lexical retrieval with source IDs and evidence excerpts *(3 tests; no vector embeddings or hosted LLM)*.
   - [**personal-ai-assistant**](https://github.com/sarvothamg/personal-ai-assistant) — Offline time-budgeted planner for synthetic task lists *(3 tests)*.
 - **Career & Productivity Systems**
