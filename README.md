@@ -106,7 +106,7 @@ The original 8 Phase 2 standalone Python prototypes (including [hcx-readiness-ag
   - [**kestra-orchestration**](https://github.com/sarvothamg/kestra-orchestration) — Fail-closed Python migration review dry run and declarative Kestra YAML template *(4 tests; YAML parsed, not executed in a live Kestra server)*.
 - **AI-Assisted Infrastructure & Retrieval**
   - [**ai-infra-ops-agent**](https://github.com/sarvothamg/ai-infra-ops-agent) — [Integrated AI infrastructure platform lab](https://github.com/sarvothamg/ai-infra-ops-agent/tree/main/platform_lab) *(39 platform tests; optional live vLLM gateway and GPU scheduling simulation)*, plus original read-only triage advisor *(3 tests)*.
-  - [**rag-secondary-brain**](https://github.com/sarvothamg/rag-secondary-brain) — SQLite-backed lexical retrieval with source IDs and evidence excerpts *(3 tests; no vector embeddings or hosted LLM)*.
+  - [**rag-secondary-brain**](https://github.com/sarvothamg/rag-secondary-brain) — SQLite lexical baseline plus persisted semantic vectors, MiniLM embeddings and FLAN-T5-small local generation *(9 unit tests; [real CPU inference smoke passed](https://github.com/sarvothamg/rag-secondary-brain/actions/runs/52625810337); no hosted LLM API)*.
   - [**personal-ai-assistant**](https://github.com/sarvothamg/personal-ai-assistant) — Offline time-budgeted planner for synthetic task lists *(3 tests)*.
 - **Career & Productivity Systems**
   - [**ai-job-alert-agent**](https://github.com/sarvothamg/ai-job-alert-agent) — Synthetic job ranking, skill-gap analysis, and eligibility review *(4 tests; no live feeds)*.
