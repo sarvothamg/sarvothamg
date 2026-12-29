@@ -1,37 +1,67 @@
 <h1 align="center">Sarvotham Golla</h1>
-<p align="center"><strong>Infrastructure &amp; Platform Engineer</strong><br/>VMware · HCX · Windows · Cloud · Automation</p>
+<p align="center"><strong>Infrastructure &amp; Platform Engineer</strong><br/>Virtualization · Systems Engineering · Infrastructure Automation · Applied AI Labs</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/sarvotham"><strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
+  &nbsp;·&nbsp;
   <a href="PORTFOLIO_PLAYBOOK.md"><strong>Engineering Playbook</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="PORTFOLIO_PHASE2.md"><strong>Phase 2 Validation</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/sarvothamg?tab=repositories"><strong>All 12 Repositories</strong></a>
+  &nbsp;·&nbsp;
+  <a href="PORTFOLIO_PHASE2.md"><strong>Lab Validation</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/sarvothamg?tab=repositories"><strong>All Repositories</strong></a>
 </p>
 
-<p align="center"><strong>12 repositories · 32 standalone tests · GitHub Actions · Personal lab scope</strong></p>
+<p align="center"><img src="assets/section-divider.svg" alt="" width="100%" /></p>
 
-<p align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%" />
-</p>
+<h2 align="center">Featured Engineering Projects</h2>
 
-## Featured Projects
+<p align="center">Virtualization &amp; Migration · Cloud &amp; Systems · AI &amp; Automation</p>
 
-<p align="center">
-  <a href="https://github.com/sarvothamg/vmware-automation"><img src="assets/cinematic/vmware.jpg" width="32%" alt="VMware Automation — vSphere automation with Ansible, PowerCLI and readiness APIs." /></a>
-  <a href="https://github.com/sarvothamg/hcx-readiness-agent"><img src="assets/cinematic/hcx.jpg" width="32%" alt="HCX Readiness Agent — Offline capacity and evidence checks with fail-closed approval gates." /></a>
-  <a href="https://github.com/sarvothamg/cloud-infrastructure-automation"><img src="assets/cinematic/iac.jpg" width="32%" alt="Cloud Infrastructure — Terraform templates, network planning and policy checks for AWS and Azure." /></a>
-</p>
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/sarvothamg/vmware-automation"><img src="assets/cinematic/vmware.jpg" width="100%" alt="VMware Automation concept illustration" /></a><br/>
+      <strong><a href="https://github.com/sarvothamg/vmware-automation">VMware Automation</a></strong><br/>
+      <sub>vSphere • PowerCLI • Ansible</sub><br/>
+      <a href="https://github.com/sarvothamg/vmware-automation">Explore source code →</a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/sarvothamg/hcx-readiness-agent"><img src="assets/cinematic/hcx.jpg" width="100%" alt="HCX Migration Readiness concept illustration" /></a><br/>
+      <strong><a href="https://github.com/sarvothamg/hcx-readiness-agent">HCX Migration Readiness</a></strong><br/>
+      <sub>Python • HCX • Validation</sub><br/>
+      <a href="https://github.com/sarvothamg/hcx-readiness-agent">Explore source code →</a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/sarvothamg/cloud-infrastructure-automation"><img src="assets/cinematic/iac.jpg" width="100%" alt="Cloud Infrastructure concept illustration" /></a><br/>
+      <strong><a href="https://github.com/sarvothamg/cloud-infrastructure-automation">Cloud Infrastructure</a></strong><br/>
+      <sub>Terraform • AWS • Azure</sub><br/>
+      <a href="https://github.com/sarvothamg/cloud-infrastructure-automation">Explore source code →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/sarvothamg/ansible-windows-automation"><img src="assets/cinematic/windows.jpg" width="100%" alt="Windows Automation concept illustration" /></a><br/>
+      <strong><a href="https://github.com/sarvothamg/ansible-windows-automation">Windows Automation</a></strong><br/>
+      <sub>Windows Server • AD • Ansible</sub><br/>
+      <a href="https://github.com/sarvothamg/ansible-windows-automation">Explore source code →</a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/sarvothamg/ai-infra-ops-agent"><img src="assets/cinematic/ai-operator.png" width="100%" alt="AI Infrastructure Operations concept illustration" /></a><br/>
+      <strong><a href="https://github.com/sarvothamg/ai-infra-ops-agent">AI Infrastructure Operations</a></strong><br/>
+      <sub>Read-only alert triage using fictional telemetry</sub><br/>
+      <sub>Python • Alert triage • Offline</sub><br/>
+      <a href="https://github.com/sarvothamg/ai-infra-ops-agent">Explore source code →</a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/sarvothamg/rag-secondary-brain"><img src="assets/cinematic/rag.jpg" width="100%" alt="Knowledge Retrieval concept illustration" /></a><br/>
+      <strong><a href="https://github.com/sarvothamg/rag-secondary-brain">Knowledge Retrieval</a></strong><br/>
+      <sub>Python • SQLite • Retrieval</sub><br/>
+      <a href="https://github.com/sarvothamg/rag-secondary-brain">Explore source code →</a>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <a href="https://github.com/sarvothamg/ansible-windows-automation"><img src="assets/cinematic/windows.jpg" width="32%" alt="Windows Automation — Windows Server playbooks with WinRM HTTPS and explicit change approvals." /></a>
-  <a href="https://github.com/sarvothamg/ai-infra-ops-agent"><img src="assets/cinematic/ops.jpg" width="32%" alt="AI Infrastructure Ops — Read-only alert triage and deterministic recommendations using fictional data." /></a>
-  <a href="https://github.com/sarvothamg/rag-secondary-brain"><img src="assets/cinematic/rag.jpg" width="32%" alt="Secondary Brain — Local SQLite search with source IDs and evidence excerpts." /></a>
-</p>
-
-*Concept illustrations for personal lab projects; click any card to explore its source code.*
+*Concept illustrations for personal lab projects; not production screenshots. AI operations is a deterministic, read-only lab prototype.*
 
 ## Portfolio Architecture
 
